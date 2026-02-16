@@ -1,0 +1,27 @@
+.flex-box{
+    border: 1px;
+}
+table {
+    border-collapse: collapse;
+}
+table th, table td {
+    border: solid 1px black;
+}
+.sqear{
+    width: 100px;
+    height: 100px;
+    background: black;
+    border-radius: 10px 20px 30px 40px;
+}
+.triangle {
+    width: 0px;
+    height: 0px;
+    background: blue;
+    border-bottom: 100px solid black;
+    border-left: 200px solid yellow;
+    border-right: 200px solid red;
+}
+.aiu{
+    color: blue;
+    background-color: chocolate;
+}
